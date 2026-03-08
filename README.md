@@ -12,10 +12,8 @@
 4️⃣ Key Visualizations
     ![Sales by Region](images/sales_by_region.png)
     *Shows total sales for each region.*
-
     ![Profit by Region](images/profit_by_region.png)
     *Shows total profit for each region.*
-
     ![Sales & Profit by Category](images/category_summary.png)
     *Shows sales and profit for each product category.*
 
